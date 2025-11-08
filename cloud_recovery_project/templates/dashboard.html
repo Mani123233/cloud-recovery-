@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Private Cloud Storage Agent</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>☁️ Private Cloud Storage Agent</h1>
+      <nav>
+        <a href="/login" class="btn">Login</a>
+      </nav>
+    </header>
+
+    <div class="dashboard">
+      <div class="section upload-section">
+        <h2>📤 Upload File</h2>
+        <form id="uploadForm" enctype="multipart/form-data">
+          <input type="file" id="fileInput" name="file" required>
+          <button type="submit" class="btn primary">Upload</button>
+        </form>
+        <div id="uploadMessage"></div>
+      </div>
+
+      <div class="section recover-section">
+        <h2>♻️ Recover File</h2>
+        <form id="recoverForm">
+          <input type="text" id="recoverFilename" name="filename" placeholder="Enter filename to recover" required>
+          <button type="submit" class="btn secondary">Recover</button>
+        </form>
+        <div id="recoverMessage"></div>
+      </div>
+
+      <div class="section files-section">
+        <h2>📁 Your Files</h2>
+        <div id="fileList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Load file list on page load
+    function loadFiles() {
+      fetch('/files')
+        .then(response => response.json())
+        .then(data => {
+          const fileList = document.getElementById('fileList');
+          fileList.innerHTML = '';
+          if (data.length === 0) {
+            fileList.innerHTML = '<p>No files uploaded yet.</p>';
+          } else {
+            data.forEach(file => {
+              const fileItem = document.createElement('div');
+              fileItem.className = 'file-item';
+              fileItem.innerHTML = `
+                <span>${file.name} (${(file.size / 1024).toFixed(2)} KB) - ${file.uploaded}</span>
+                <div class="file-actions">
+                  <button class="btn download-btn" onclick="downloadFile('${file.name}')">Download</button>
+                  <button class="btn delete-btn" onclick="deleteFile('${file.name}')">Delete</button>
+                </div>
+              `;
+              fileList.appendChild(fileItem);
+            });
+          }
+        })
+        .catch(error => console.error('Error loading files:', error));
+    }
+
+    // Upload file
+    document.getElementById('uploadForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const formData = new FormData(this);
+      const message = document.getElementById('uploadMessage');
+
+      fetch('/upload', {
+        method: 'POST',
+        body: formData
+      })
+      .then(response => response.text())
+      .then(data => {
+        message.innerHTML = data;
+        if (data.includes('✅')) {
+          loadFiles();
+          document.getElementById('fileInput').value = '';
+        }
+      })
+      .catch(error => {
+        message.innerHTML = '❌ Error uploading file.';
+        console.error('Error:', error);
+      });
+    });
+
+    // Recover file
+    document.getElementById('recoverForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const formData = new FormData(this);
+      const message = document.getElementById('recoverMessage');
+
+      fetch('/recover', {
+        method: 'POST',
+        body: formData
+      })
+      .then(response => response.text())
+      .then(data => {
+        message.innerHTML = data;
+        if (data.includes('♻️')) {
+          loadFiles();
+          document.getElementById('recoverFilename').value = '';
+        }
+      })
+      .catch(error => {
+        message.innerHTML = '❌ Error recovering file.';
+        console.error('Error:', error);
+      });
+    });
+
+    // Download file
+    function downloadFile(filename) {
+      window.location.href = `/download/${filename}`;
+    }
+
+    // Delete file
+    function deleteFile(filename) {
+      if (confirm(`Are you sure you want to delete "${filename}"?`)) {
+        fetch(`/delete/${filename}`, {
+          method: 'DELETE'
+        })
+        .then(response => response.json())
+        .then(data => {
+          alert(data.message);
+          if (data.success) {
+            loadFiles();
+          }
+        })
+        .catch(error => {
+          alert('❌ Error deleting file.');
+          console.error('Error:', error);
+        });
+      }
+    }
+
+    // Load files on page load
+    loadFiles();
+  </script>
+</body>
+</html>

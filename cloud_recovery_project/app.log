@@ -1,0 +1,380 @@
+2025-11-08 19:46:50,341 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 19:46:50,341 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 19:49:56,791 - INFO - 127.0.0.1 - - [08/Nov/2025 19:49:56] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-08 19:49:56,822 - INFO - 127.0.0.1 - - [08/Nov/2025 19:49:56] "GET /login HTTP/1.1" 200 -
+2025-11-08 19:50:02,881 - INFO - 127.0.0.1 - - [08/Nov/2025 19:50:02] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 19:50:02,905 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\Documents\cloud_recovery_project\app.py", line 39, in index
+    return render_template('dashboard.html')
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: dashboard.html
+2025-11-08 19:50:02,941 - INFO - 127.0.0.1 - - [08/Nov/2025 19:50:02] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-08 19:50:46,652 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 19:50:46,652 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 19:50:54,481 - INFO - 127.0.0.1 - - [08/Nov/2025 19:50:54] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 19:50:54,488 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\Documents\cloud_recovery_project\app.py", line 39, in index
+    return render_template('dashboard.html')
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: dashboard.html
+2025-11-08 19:50:54,493 - INFO - 127.0.0.1 - - [08/Nov/2025 19:50:54] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-08 19:51:04,925 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 19:51:04,925 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 19:51:13,123 - INFO - 127.0.0.1 - - [08/Nov/2025 19:51:13] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 19:51:13,137 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\Documents\cloud_recovery_project\app.py", line 39, in index
+    return render_template('dashboard.html')
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: dashboard.html
+2025-11-08 19:51:13,140 - INFO - 127.0.0.1 - - [08/Nov/2025 19:51:13] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-08 19:51:58,179 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 19:51:58,179 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 19:52:15,832 - INFO - 127.0.0.1 - - [08/Nov/2025 19:52:15] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-08 19:52:15,845 - INFO - 127.0.0.1 - - [08/Nov/2025 19:52:15] "GET /login HTTP/1.1" 200 -
+2025-11-08 19:52:20,887 - INFO - 127.0.0.1 - - [08/Nov/2025 19:52:20] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 19:52:20,903 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\Documents\cloud_recovery_project\app.py", line 39, in index
+    return render_template('dashboard.html')
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: dashboard.html
+2025-11-08 19:52:20,907 - INFO - 127.0.0.1 - - [08/Nov/2025 19:52:20] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-08 19:52:38,964 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 19:52:38,964 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 19:52:46,409 - INFO - 127.0.0.1 - - [08/Nov/2025 19:52:46] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 19:52:46,417 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\Documents\cloud_recovery_project\app.py", line 39, in index
+    return render_template('dashboard.html')
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: dashboard.html
+2025-11-08 19:52:46,420 - INFO - 127.0.0.1 - - [08/Nov/2025 19:52:46] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-08 19:53:27,819 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 19:53:27,819 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 19:53:35,793 - INFO - 127.0.0.1 - - [08/Nov/2025 19:53:35] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 19:53:35,803 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\Documents\cloud_recovery_project\app.py", line 39, in index
+    return render_template('dashboard.html')
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: dashboard.html
+2025-11-08 19:53:35,807 - INFO - 127.0.0.1 - - [08/Nov/2025 19:53:35] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-08 19:54:08,924 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 19:54:08,925 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 19:54:18,944 - INFO - 127.0.0.1 - - [08/Nov/2025 19:54:18] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 19:54:18,954 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\Documents\cloud_recovery_project\app.py", line 39, in index
+    return render_template('dashboard.html')
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: dashboard.html
+2025-11-08 19:54:18,958 - INFO - 127.0.0.1 - - [08/Nov/2025 19:54:18] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-08 19:55:51,464 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 19:55:51,464 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 19:56:01,409 - INFO - 127.0.0.1 - - [08/Nov/2025 19:56:01] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 19:56:01,413 - ERROR - Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 2190, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1486, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1484, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\app.py", line 1469, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\Documents\cloud_recovery_project\app.py", line 39, in index
+    return render_template('dashboard.html')
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 64, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Mani Kandan\AppData\Local\Programs\Python\Python314\Lib\site-packages\flask\templating.py", line 98, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: dashboard.html
+2025-11-08 19:56:01,419 - INFO - 127.0.0.1 - - [08/Nov/2025 19:56:01] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-11-08 19:59:01,618 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 19:59:01,619 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 20:08:44,600 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 20:08:44,600 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 20:09:47,075 - INFO - 127.0.0.1 - - [08/Nov/2025 20:09:47] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 20:09:47,090 - INFO - 127.0.0.1 - - [08/Nov/2025 20:09:47] "GET / HTTP/1.1" 200 -
+2025-11-08 20:09:53,162 - INFO - 127.0.0.1 - - [08/Nov/2025 20:09:53] "GET /files HTTP/1.1" 200 -
+2025-11-08 20:10:46,412 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 20:10:46,412 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 20:11:06,212 - INFO - 127.0.0.1 - - [08/Nov/2025 20:11:06] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 20:11:06,227 - INFO - 127.0.0.1 - - [08/Nov/2025 20:11:06] "GET / HTTP/1.1" 200 -
+2025-11-08 20:11:31,038 - INFO - File 'test_file.txt' uploaded and backed up successfully.
+2025-11-08 20:11:31,038 - INFO - 127.0.0.1 - - [08/Nov/2025 20:11:31] "POST /upload HTTP/1.1" 200 -
+2025-11-08 20:11:35,130 - INFO - 127.0.0.1 - - [08/Nov/2025 20:11:35] "GET /files HTTP/1.1" 200 -
+2025-11-08 20:11:40,310 - INFO - 127.0.0.1 - - [08/Nov/2025 20:11:40] "GET /download/test_file.txt HTTP/1.1" 200 -
+2025-11-08 20:11:51,254 - INFO - File 'test_file.txt' deleted successfully.
+2025-11-08 20:11:51,255 - INFO - 127.0.0.1 - - [08/Nov/2025 20:11:51] "DELETE /delete/test_file.txt HTTP/1.1" 200 -
+2025-11-08 20:11:59,211 - INFO - File 'test_file.txt' recovered from backup.
+2025-11-08 20:11:59,211 - INFO - 127.0.0.1 - - [08/Nov/2025 20:11:59] "POST /recover HTTP/1.1" 200 -
+2025-11-08 20:12:05,556 - INFO - 127.0.0.1 - - [08/Nov/2025 20:12:05] "GET /files HTTP/1.1" 200 -
+2025-11-08 20:15:08,343 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 20:15:08,344 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 20:15:25,999 - INFO - 127.0.0.1 - - [08/Nov/2025 20:15:25] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-08 20:15:26,022 - INFO - 127.0.0.1 - - [08/Nov/2025 20:15:26] "GET /login HTTP/1.1" 200 -
+2025-11-08 20:15:59,343 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 20:15:59,343 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 20:16:07,410 - INFO - 127.0.0.1 - - [08/Nov/2025 20:16:07] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-08 20:16:07,423 - INFO - 127.0.0.1 - - [08/Nov/2025 20:16:07] "GET /login HTTP/1.1" 200 -
+2025-11-08 20:16:34,115 - INFO - 10.65.35.182 - - [08/Nov/2025 20:16:34] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-08 20:16:34,184 - INFO - 10.65.35.182 - - [08/Nov/2025 20:16:34] "GET /login HTTP/1.1" 200 -
+2025-11-08 20:16:34,275 - INFO - 10.65.35.182 - - [08/Nov/2025 20:16:34] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-08 20:16:34,944 - INFO - 10.65.35.182 - - [08/Nov/2025 20:16:34] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-08 20:16:47,563 - INFO - 10.65.35.182 - - [08/Nov/2025 20:16:47] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-08 20:16:47,583 - INFO - 10.65.35.182 - - [08/Nov/2025 20:16:47] "GET / HTTP/1.1" 200 -
+2025-11-08 20:16:47,606 - INFO - 10.65.35.182 - - [08/Nov/2025 20:16:47] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-11-08 20:16:47,801 - INFO - 10.65.35.182 - - [08/Nov/2025 20:16:47] "GET /files HTTP/1.1" 200 -
+2025-11-08 20:17:03,214 - INFO - File 'EXCE7129.JPG' uploaded and backed up successfully.
+2025-11-08 20:17:03,215 - INFO - 10.65.35.182 - - [08/Nov/2025 20:17:03] "POST /upload HTTP/1.1" 200 -
+2025-11-08 20:17:03,290 - INFO - 10.65.35.182 - - [08/Nov/2025 20:17:03] "GET /files HTTP/1.1" 200 -
+2025-11-08 20:19:29,515 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.65.35.182:5000
+2025-11-08 20:19:29,515 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-08 20:19:37,329 - INFO - 127.0.0.1 - - [08/Nov/2025 20:19:37] "GET / HTTP/1.1" 200 -
+2025-11-08 20:20:25,224 - INFO - 127.0.0.1 - - [08/Nov/2025 20:20:25] "GET / HTTP/1.1" 200 -
+2025-11-08 20:20:25,281 - INFO - 127.0.0.1 - - [08/Nov/2025 20:20:25] "GET /static/style.css HTTP/1.1" 200 -
+2025-11-08 20:20:25,899 - INFO - 127.0.0.1 - - [08/Nov/2025 20:20:25] "GET /files HTTP/1.1" 200 -
+2025-11-08 20:20:26,302 - INFO - 127.0.0.1 - - [08/Nov/2025 20:20:26] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
